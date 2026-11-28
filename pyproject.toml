@@ -1,0 +1,17 @@
+[project]
+name = "forwardemail"
+version = "0.1.0"
+description = "Forward email from Yahoo to Proton"
+readme = "README.md"
+authors = [
+    { name = "John Buzzell", email = "buzzell386@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+forwardemail = "forwardemail:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
