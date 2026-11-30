@@ -7,7 +7,9 @@ authors = [
     { name = "John Buzzell", email = "buzzell386@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "imapclient>=4.3.0",
+]
 
 [project.scripts]
 forwardemail = "forwardemail:main"
